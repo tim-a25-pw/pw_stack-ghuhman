@@ -5,103 +5,54 @@
     <div class="wrapper">
 
         <div class="hero_media">
-            <img src="assets/images/bg-hero.jpg" alt="Skieur étoile" />
+            <img src="assets/images/hero.jpg" alt="hero">
+        </div>
+    
+        <div class="hero_content">
+            <span class="label">PORTFOLIO</span>
+            <h1>Découvrez les visuels 3D de Roman Bratschi</h1>
+            <p>Designer et artiste, Roman Bratschi crée des visuels 3D abstraits aux détails époustouflants.</p>
+    
+            <a href="#" class="btn"><span class="label">VOIR LES PROJETS</span></a>
         </div>
 
-        <div class="hero_content" data-scrolly="fromBottom">
-            <h1>
-                La <span class="h1_bold">crème</span>
-                <br />
-                de la <span class="h1_italic">crème</span>
-            </h1>
-            <p>
-                Votre rêve de p’tit cul est sur le point de se réaliser. Vous avez toujours rêvé de performer autant sur les internets que sur une surface glacée.
-                Saississez votre chance dès aujourd’hui et joignez l’équipe de timCanada afin de vous dépasser dans un environement sécurisé et serein.
-            </p>
-            <a href="#" class="button">Joignez notre équipe</a>
-        </div>
-
-    </div>
-</section>
-
-
-<!-- Athlètes -->
-<section class="section athletes">
-    <div class="wrapper">
-
-        <h2 data-scrolly="fromBottom">Nos athlètes</h2>
-        <div class="athletes_intro" data-scrolly="fromBottom">
-            <p>
-                Nos athlètes sont sélectionnés parmi les meilleurs de leur génération. Sans aucun ajout d’hormones de croissances (à l’exception des Doritos), ils perfoment
-                toujours à leur maximum.
-            </p>
-        </div>
-        
-        <div class="cards" data-scrolly="fromBottom">
+        <div class="hero_options">
+            <div class="hero_links">
+                <a href="#" class="hero_link">
+                    <svg class="icon icon--sm">
+                        <use href="#icon-twitter"></use>
+                    </svg>
+                </a>
+                <a href="#" class="hero_link">
+                    <svg class="icon icon--sm">
+                        <use href="#icon-linkedin"></use>
+                    </svg>
+                </a>
+                <a href="#" class="hero_link">
+                    <svg class="icon icon--sm">
+                        <use href="#icon-google"></use>
+                    </svg>
+                </a>
+            </div>
             
-            <div class="card">
-                <div class="card_media">
-                    <img src="assets/images/matt-pratt.jpg" alt="" />
-                </div>
-                <div class="card_content">
-                    <h3>Matt Pratt</h3>
-                    <svg class="icon icon--xl">
-                        <use xlink:href="#icon-snow"></use>
+            <div class="hero_arrows">
+                <a href="#" class="hero_arrow">
+                    <svg class="icon icon--md">
+                        <use href="#icon-arrow"></use>
                     </svg>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card_media">
-                    <img src="assets/images/ben-lavigne.jpg" alt="" />
-                </div>
-                <div class="card_content">
-                    <h3>Ben Lavigne</h3>
-                    <svg class="icon icon--xl">
-                        <use xlink:href="#icon-skate"></use>
+                </a>
+                <a href="#" class="hero_arrow">
+                    <svg class="icon icon--md">
+                        <use href="#icon-arrow"></use>
                     </svg>
-                </div>
+                </a>
             </div>
-
-            <div class="card">
-                <div class="card_media">
-                    <img src="assets/images/jeff-white.jpg" alt="" />
-                </div>
-                <div class="card_content">
-                    <h3>Jeff White</h3>
-                    <svg class="icon icon--xl">
-                        <use xlink:href="#icon-ski"></use>
-                    </svg>
-                </div>
-            </div>
-
         </div>
+
+        <div class="hero_contact">
+            <span>CONTACT</span>
+        </div>
+
     </div>
 </section>
 
-
-<!-- Gallery -->
-<section class="gallerie">
-    <div class="wrapper">
-        <h2 data-scrolly="fromBottom">Sports en image</h2>
-    </div>
-        
-        <div class="swiper" data-component="Carousel" data-vertical data-scrolly="fromBottom">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                    <img src="assets/images/swiper1.jpg" alt="" />
-                </div>
-                <div class="swiper-slide">
-                    <img src="assets/images/swiper2.jpg" alt="" />
-                </div>
-                <div class="swiper-slide">
-                    <img src="assets/images/swiper3.jpg" alt="" />
-                </div>
-            </div>
-            <div class="swiper-pagination"></div>
-        </div>
-        
-</section>
-
-
-{% include '_partials/_footer.html' %}
